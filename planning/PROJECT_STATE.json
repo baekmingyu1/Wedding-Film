@@ -1,0 +1,115 @@
+{
+  "current_phase": "00",
+  "status": "PASS",
+  "existing_project_verified": false,
+  "phases": {
+    "00": "PASS",
+    "01": "NOT_STARTED",
+    "02": "NOT_STARTED",
+    "03": "NOT_STARTED",
+    "04": "NOT_STARTED",
+    "05": "NOT_STARTED",
+    "06": "NOT_STARTED",
+    "07": "NOT_STARTED",
+    "08": "NOT_STARTED",
+    "09": "NOT_STARTED",
+    "10": "NOT_STARTED",
+    "11": "NOT_STARTED",
+    "12": "NOT_STARTED",
+    "13": "NOT_STARTED",
+    "14": "NOT_STARTED",
+    "15": "NOT_STARTED"
+  },
+  "chapters": {
+    "12-A": "NOT_STARTED",
+    "12-B": "NOT_STARTED",
+    "12-C": "NOT_STARTED",
+    "12-D": "NOT_STARTED",
+    "12-E": "NOT_STARTED",
+    "12-F": "NOT_STARTED",
+    "12-G": "NOT_STARTED"
+  },
+  "versions": {
+    "R1": {
+      "reference_video_id": "MSwDUlUlfmw",
+      "phases": {
+        "02": "NOT_STARTED",
+        "05": "NOT_STARTED",
+        "06": "NOT_STARTED",
+        "07": "NOT_STARTED",
+        "08": "NOT_STARTED",
+        "09": "NOT_STARTED",
+        "10": "NOT_STARTED",
+        "11": "NOT_STARTED",
+        "12": "NOT_STARTED",
+        "13": "NOT_STARTED",
+        "14": "NOT_STARTED",
+        "15": "NOT_STARTED"
+      },
+      "chapters": {
+        "12-A": "NOT_STARTED",
+        "12-B": "NOT_STARTED",
+        "12-C": "NOT_STARTED",
+        "12-D": "NOT_STARTED",
+        "12-E": "NOT_STARTED",
+        "12-F": "NOT_STARTED",
+        "12-G": "NOT_STARTED"
+      },
+      "requirements": {}
+    },
+    "R2": {
+      "reference_video_id": "ViHa8uN59I0",
+      "phases": {
+        "02": "NOT_STARTED",
+        "05": "NOT_STARTED",
+        "06": "NOT_STARTED",
+        "07": "NOT_STARTED",
+        "08": "NOT_STARTED",
+        "09": "NOT_STARTED",
+        "10": "NOT_STARTED",
+        "11": "NOT_STARTED",
+        "12": "NOT_STARTED",
+        "13": "NOT_STARTED",
+        "14": "NOT_STARTED",
+        "15": "NOT_STARTED"
+      },
+      "chapters": {
+        "12-A": "NOT_STARTED",
+        "12-B": "NOT_STARTED",
+        "12-C": "NOT_STARTED",
+        "12-D": "NOT_STARTED",
+        "12-E": "NOT_STARTED",
+        "12-F": "NOT_STARTED",
+        "12-G": "NOT_STARTED"
+      },
+      "requirements": {}
+    },
+    "R3": {
+      "reference_video_id": "yCyTH3A-RZ4",
+      "phases": {
+        "02": "NOT_STARTED",
+        "05": "NOT_STARTED",
+        "06": "NOT_STARTED",
+        "07": "NOT_STARTED",
+        "08": "NOT_STARTED",
+        "09": "NOT_STARTED",
+        "10": "NOT_STARTED",
+        "11": "NOT_STARTED",
+        "12": "NOT_STARTED",
+        "13": "NOT_STARTED",
+        "14": "NOT_STARTED",
+        "15": "NOT_STARTED"
+      },
+      "chapters": {
+        "12-A": "NOT_STARTED",
+        "12-B": "NOT_STARTED",
+        "12-C": "NOT_STARTED",
+        "12-D": "NOT_STARTED",
+        "12-E": "NOT_STARTED",
+        "12-F": "NOT_STARTED",
+        "12-G": "NOT_STARTED"
+      },
+      "requirements": {}
+    }
+  }
+}
